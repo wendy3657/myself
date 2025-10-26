@@ -1,0 +1,22 @@
+.home-letter{
+    font-size: larger;
+    margin-left: 30px;
+}
+.image{
+    display: flex;
+}
+.footer >a{
+    text-decoration: none;
+    color: rgb(41, 217, 18);
+    font-size: larger!important;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+}
+.content{
+    height: 75%;
+}
+.footer{
+    height: 10;
+}

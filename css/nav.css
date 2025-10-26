@@ -1,0 +1,30 @@
+.first{
+    display: flex;
+    justify-content:space-between;
+    width: 50%;
+}
+.second{
+    display: flex;
+    justify-content: space-between;
+    background-color:grey
+}
+.khin{
+    width: 50%;
+    font-size: 40px;
+}
+.second > a , .first a{
+   text-decoration: none;
+}
+.second > a {
+    color: rgb(233, 18, 204);
+}
+.hover-eff:hover{
+    background-color: rgb(10, 144, 227);
+    padding: 20px;
+    border-radius: 10px;
+    transform:translater(1em);
+    box-shadow: 10px 5px 5px rgb(223, 88, 210);
+}
+.third{
+    background-color:gray
+}

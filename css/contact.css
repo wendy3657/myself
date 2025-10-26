@@ -1,0 +1,11 @@
+.footer >a{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    color: rgb(41, 217, 18);
+    font-size: larger!important;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+}
